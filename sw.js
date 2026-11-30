@@ -1,5 +1,5 @@
 /* Kúspide · service worker. Sube el número de versión cuando publiques cambios importantes. */
-const VERSION = 'kuspide-v1';
+const VERSION = 'kuspide-v2';
 const SHELL = ['/', '/index.html', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
